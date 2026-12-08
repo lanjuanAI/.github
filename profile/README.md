@@ -3,6 +3,7 @@
 </p>
 
 <h2 align="center">懒卷AI · 让家用单卡也能跑通 1080P 实时直播</h2>
+<p align="center"><sub>lanjuanAI · Single-GPU 12GB / 16GB Real-Time Live Streaming &amp; Interactive Avatar Engine</sub></p>
 
 <p align="center">
   <a href="https://pdd.lanjuan.xin/ai/#/enterprise"><img src="https://img.shields.io/badge/官网与云端体验-pdd.lanjuan.xin-ff6a00?style=flat" alt="官网"></a>
