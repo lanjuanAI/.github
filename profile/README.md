@@ -2,8 +2,8 @@
   <img src="https://raw.githubusercontent.com/lanjuanAI/12GB-Realtime-Live-Avatar/main/assets/banner.png" alt="懒卷AI · lanjuanAI" width="100%">
 </p>
 
-<h2 align="center">懒卷AI · 让家用单卡也能跑通 1080P 实时直播</h2>
-<p align="center"><sub>lanjuanAI · Single-GPU 12GB / 16GB Real-Time Live Streaming &amp; Interactive Avatar Engine</sub></p>
+<h2 align="center">懒卷AI · 家用单卡开源 AI 直播与实时互动引擎</h2>
+<p align="center"><sub>lanjuanAI · Open-Source Local AI Streamer, Live Avatar &amp; Digital Human Engine on a Single 12GB / 16GB Consumer GPU</sub></p>
 
 <p align="center">
   <a href="https://pdd.lanjuan.xin/ai/#/enterprise"><img src="https://img.shields.io/badge/官网与云端体验-pdd.lanjuan.xin-ff6a00?style=flat" alt="官网"></a>
@@ -17,7 +17,7 @@
 
 | 项目 | 定位 | 硬件门槛 |
 |---|---|---|
-| [**12GB-Realtime-Live-Avatar**](https://github.com/lanjuanAI/12GB-Realtime-Live-Avatar) | 单卡实时口播 + 互动动作/唱歌 + 弹幕实时回复，每一帧无缝衔接 | **单张 12G / 16G 消费级显卡** |
+| [**12GB-Realtime-Live-Avatar**](https://github.com/lanjuanAI/12GB-Realtime-Live-Avatar) | 开源 AI 直播本地部署：单卡实时口播 + 虚拟主播互动动作/唱歌 + 实时弹幕互动 + OBS 7×24 无缝推流 | **单张 12G / 16G 消费级显卡** |
 
 ### 懒卷AI 云端开播（0 显卡 · 自带商用授权）
 
