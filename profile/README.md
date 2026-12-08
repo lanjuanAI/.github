@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/lanjuanAI/12GB-Realtime-Live/main/assets/banner.png" alt="懒卷AI · lanjuanAI" width="100%">
+  <img src="https://raw.githubusercontent.com/lanjuanAI/12GB-Realtime-Live-Avatar/main/assets/banner.png" alt="懒卷AI · lanjuanAI" width="100%">
 </p>
 
 <h2 align="center">懒卷AI · 让家用单卡也能跑通 1080P 实时直播</h2>
@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://pdd.lanjuan.xin/ai/#/enterprise"><img src="https://img.shields.io/badge/官网与云端体验-pdd.lanjuan.xin-ff6a00?style=flat" alt="官网"></a>
-  <a href="https://github.com/lanjuanAI/12GB-Realtime-Live"><img src="https://img.shields.io/badge/开源主力仓-12GB--Realtime--Live-2ea44f?style=flat&logo=github" alt="开源仓库"></a>
+  <a href="https://github.com/lanjuanAI/12GB-Realtime-Live-Avatar"><img src="https://img.shields.io/badge/开源主力仓-12GB--Realtime--Live--Avatar-2ea44f?style=flat&logo=github" alt="开源仓库"></a>
   <a href="https://www.bilibili.com/video/BV1FGkozSE9K"><img src="https://img.shields.io/badge/B站三档实拍对比-点击观看-fb7299?style=flat&logo=bilibili&logoColor=white" alt="B站视频"></a>
 </p>
 
@@ -17,7 +17,7 @@
 
 | 项目 | 定位 | 硬件门槛 |
 |---|---|---|
-| [**12GB-Realtime-Live**](https://github.com/lanjuanAI/12GB-Realtime-Live) | 单卡实时口播 + 互动动作/唱歌 + 弹幕实时回复，每一帧无缝衔接 | **单张 12G / 16G 消费级显卡** |
+| [**12GB-Realtime-Live-Avatar**](https://github.com/lanjuanAI/12GB-Realtime-Live-Avatar) | 单卡实时口播 + 互动动作/唱歌 + 弹幕实时回复，每一帧无缝衔接 | **单张 12G / 16G 消费级显卡** |
 
 ### 懒卷AI 云端开播（0 显卡 · 自带商用授权）
 
